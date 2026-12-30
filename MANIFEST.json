@@ -1,7 +1,7 @@
 {
   "package": "pandaai-mining",
   "generated_at_utc": "2026-12-31",
-  "policy": "GitHub-ready sanitized release; includes .github workflow and setup doc",
+  "policy": "GitHub-ready sanitized release; includes trilingual README, .github workflow and setup doc",
   "files": [
     {
       "path": "CITATION.cff",
@@ -34,9 +34,19 @@
       "sha256": "3480d191121839dfd93cdcaff265edf4d2fd2b5c99c267ca3f467405563992cd"
     },
     {
+      "path": "README.ja.md",
+      "bytes": 2850,
+      "sha256": "20350eb67587451c3320d400cd0c7c5b5db84c219871579b905aba693579ca4a"
+    },
+    {
       "path": "README.md",
-      "bytes": 500,
-      "sha256": "ca0f2c95d5751cdb76265d680a1626c73f79f9f88705dc4ed9968e6b505374ae"
+      "bytes": 2429,
+      "sha256": "7384a82fca4f70e4d71421e15d43f9c776b1a456384d12e96d4382213d9ffd69"
+    },
+    {
+      "path": "README.zh.md",
+      "bytes": 2215,
+      "sha256": "8b20c1d065d9a9fd33cdefd72fad030e23cacc909c5f4389a8f043d9274a1203"
     },
     {
       "path": "REDACTION_LOG.json",
@@ -90,8 +100,8 @@
     },
     {
       "path": "verify.py",
-      "bytes": 4208,
-      "sha256": "8ea1b7b4d753430b435a8208f08bd13c4c42ef9594c89af64caeb84ef056de83"
+      "bytes": 4288,
+      "sha256": "b93e3f02e3de3eb5764aac46690b5c935d5eba19d2e47f508a67ef39dcb6301a"
     },
     {
       "path": ".github/workflows/verify.yml",
@@ -99,6 +109,6 @@
       "sha256": "458c305fb11017ec6dbe3c4539f15073d3729a7fcf7885cc40e64dc9323d1a32"
     }
   ],
-  "total_files": 19,
-  "total_bytes": 24341
+  "total_files": 21,
+  "total_bytes": 31415
 }
