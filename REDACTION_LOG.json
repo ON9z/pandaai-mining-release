@@ -1,0 +1,11 @@
+{
+  "package": "pandaai-mining",
+  "generated_at_utc": "2026-12-30T16:57:19.133542+00:00",
+  "files": 7,
+  "bytes": 14580,
+  "excluded": 74,
+  "counts": {
+    "platform_id": 5
+  },
+  "files_changed": 1
+}
