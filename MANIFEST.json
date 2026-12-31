@@ -1,77 +1,77 @@
 {
   "package": "pandaai-mining",
-  "generated_at_utc": "2026-12-31",
+  "generated_at_utc": "2027-01-01",
   "policy": "GitHub-ready sanitized release; organized root, trilingual README, .github workflow and setup doc",
   "files": [
     {
-      "path": "CITATION.cff",
-      "bytes": 330,
-      "sha256": "74940c1605628675068e36765c5e897f383dd4260825d57eaccaa47de695a5be"
+      "path": ".gitattributes",
+      "bytes": 83,
+      "sha256": "9e5a1d0c0e5e749bab1ad59be20306ac75ca75bf9e13c87d2d2ed2aca8d88a70"
     },
     {
-      "path": "GITHUB_SETUP.md",
-      "bytes": 556,
-      "sha256": "4cfed6232ec2926180be432cad394c43286f73736628d43e653fe3e993fb118a"
+      "path": "CITATION.cff",
+      "bytes": 380,
+      "sha256": "052d5ab445b4440f48e44b868d7950fadb76d19640507bfce6efb4c0b684a634"
     },
     {
       "path": "LICENSE",
-      "bytes": 1893,
-      "sha256": "5a924e90f0a56e4aef50531d6c85a7d6b1e059b2cc59b939ca19962550b4dad9"
+      "bytes": 1854,
+      "sha256": "cfb6325cc3a60fd4e8ca1f20ae2b6089efc6f9688316024652a80d5903faaf2f"
     },
     {
       "path": "README.ja.md",
-      "bytes": 2874,
-      "sha256": "f321bf5815f28dd7ad4c6fe626234a9f8cfc5a5f0c82752b2d558f39a7507157"
+      "bytes": 18081,
+      "sha256": "0ebdd33312aba33a4017848143c84afb56e9158a7fb32df8b97849f7cd4e3a2f"
     },
     {
       "path": "README.md",
-      "bytes": 2453,
-      "sha256": "2e12067aaf22acb24cabc1db1ca52e72ffb090a57d2ed4397ef1d17b582fb225"
+      "bytes": 14809,
+      "sha256": "c2e8bd910d1e3ed887913aa09d41eefdaadc368b0250ab6eefb25111f4dcfca2"
     },
     {
       "path": "README.zh.md",
-      "bytes": 2239,
-      "sha256": "a6272756e20955f8ea47fe4ea4990e644fcf21c367feeac7e6d93dfa4a46ae49"
+      "bytes": 13932,
+      "sha256": "6fdf5fe290c305bb7187d97929a6380f2738a3c2db7eef9ed4de60212768352f"
     },
     {
       "path": "verify.py",
-      "bytes": 4288,
-      "sha256": "b93e3f02e3de3eb5764aac46690b5c935d5eba19d2e47f508a67ef39dcb6301a"
+      "bytes": 4229,
+      "sha256": "2d92fb860c5fc3cc67248dfeb425b89d7bbdb7402bd86dc431735dcb800bdb64"
     },
     {
       "path": ".github/workflows/verify.yml",
-      "bytes": 252,
-      "sha256": "458c305fb11017ec6dbe3c4539f15073d3729a7fcf7885cc40e64dc9323d1a32"
+      "bytes": 241,
+      "sha256": "58d61ec3176a28dc6145d179ded7a2e0f36e619abafa32730de94b48ffe80062"
     },
     {
       "path": "docs/DATA_AVAILABILITY.md",
-      "bytes": 300,
-      "sha256": "85e773d32d032087ac3cccc091937b59b279142f34719f1ff59ffe40a88aaff6"
+      "bytes": 371,
+      "sha256": "6309cbb1b4249cca66e149a46cca937bb3f36fbaeda12dde6ca24f6c27028122"
     },
     {
       "path": "docs/EXCLUSIONS.md",
-      "bytes": 247,
-      "sha256": "0dfc20ad3be5afab46d25467dd8b4c7fecc4418cd912e8e97f9e47f44a85125e"
+      "bytes": 244,
+      "sha256": "3cbfce0b563ecf6588dbff4028cc870771d8ff2a9e628ec5b905f3295137ebf0"
     },
     {
       "path": "docs/PRIVACY.md",
-      "bytes": 353,
-      "sha256": "3480d191121839dfd93cdcaff265edf4d2fd2b5c99c267ca3f467405563992cd"
+      "bytes": 350,
+      "sha256": "467b33c87a333e59de725c897e63bcf9e823937a3377cc580e62ebd4e66710ea"
     },
     {
       "path": "docs/REDACTION_LOG.json",
-      "bytes": 213,
-      "sha256": "16471ad877d3775afc55fb4aa04f44c87e622c68c45b683a7e1076f9dc664d6a"
+      "bytes": 203,
+      "sha256": "60574fa148caa94fc2121fd84319b4c3c60150670f46337848297d13578f0c87"
     },
     {
       "path": "docs/SECURITY.md",
-      "bytes": 572,
-      "sha256": "63716220d3d824d4056adfd9657f4dd3fe73078f8ab82d143188ca8c14b82b85"
+      "bytes": 483,
+      "sha256": "9757db739ff6090cfafb0c0fb9ae937d969a34a118ba7989a15cb0f62d57a580"
     },
     {
       "path": "docs/THIRD_PARTY.md",
-      "bytes": 337,
-      "sha256": "f9985ac714715bd415ba5b58949dc465cda689a5ce10af02c63f564b9b58018d"
+      "bytes": 263,
+      "sha256": "9b159248380b0cd1571e84eab332e160200589a0d60bde3062c1701f6ec036d5"
     },
     {
       "path": "reports/SUBMISSION.md",
@@ -110,5 +110,5 @@
     }
   ],
   "total_files": 21,
-  "total_bytes": 31487
+  "total_bytes": 70103
 }
