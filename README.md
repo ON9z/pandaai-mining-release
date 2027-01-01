@@ -7,6 +7,8 @@
 ![Release](https://img.shields.io/badge/release-v0.2.0-blue)
 ![Status](https://img.shields.io/badge/status-exploratory-orange)
 
+**Lifecycle:** research release v0.2.0 (2026-12-31) — frozen; no further updates are planned except errata. **Author:** Jiadong Lin (林嘉栋), independent researcher — please use GitHub issues for corrections.
+
 > **What does a factor-mining competition entry look like from the inside?** This repository is the method-and-aggregate record of an exploration on the PandaAI platform. It ships six platform backtest reports covering **56 candidate rows and 31 distinct factor names**, plus the submission note for a **five-factor "small-cap value" pool** (submitted 2026-08-31). The author's own conclusion: the pool is mainly a **small-cap (size) beta** under the competition's equal-weight-vs-cap-weight benchmark, **not a new alpha**.
 
 Raw platform results, account data, platform factor IDs, and market data are excluded. Only the aggregate reports and the submission note are published.
@@ -93,7 +95,7 @@ Expected output:
   "ok": true,
   "package": "pandaai-mining",
   "files": 21,
-  "bytes": 70103,
+  "bytes": 78164,
   "errors": [],
   "error_count": 0
 }
@@ -120,6 +122,10 @@ There is no other executable code in this repository.
 - **Raw results are excluded.** Without the raw payloads, numbers in the reports cannot be recomputed. Pattern-based redaction is not a guarantee of anonymity (`docs/PRIVACY.md`).
 - **Not investment advice.**
 
+## Why this matters
+
+Most public factor write-ups show a winning backtest. This repository publishes the opposite kind of evidence: six platform reports in which the only robust signal is a size beta, and a submitted five-factor pool that the author himself describes as size-dominated. That makes it useful in three ways: as a record of what a real competition backtest output looks like, as an example of reading a result honestly (β not α), and as a warning that platform-specific diagnostics such as `long_sharpe` are not official scores.
+
 ## Glossary
 
 | Term | Meaning |
@@ -133,6 +139,12 @@ There is no other executable code in this repository.
 | C metrics | The platform's official pool-level competition score for a submitted pool; these reports do not print it, and the single-factor diagnostics are not a substitute (the submission note mentions competition score components A 20% and C 45%) |
 | `p < 0.0033` | Multiple-testing reference printed on the two 15-candidate reports (≈ 0.05/15); other reports print 0.0019 or 0.0016 |
 | Size-neutralization | Splitting the universe by market cap to see whether a value/growth factor survives inside large caps |
+| beta / alpha | Beta is return explained by a common exposure (here: the small-cap / size factor); alpha is return left over after that exposure. The submission note states the pool is size beta, not alpha |
+| RankIC | Rank correlation (Spearman) between factor values and forward returns, averaged over rebalance periods; shown per candidate in `candidates_b2.report.md` (e.g. `size` −0.0441) |
+| ICIR | Mean IC divided by its standard deviation across periods (information ratio of the IC); a stability measure, not a return measure |
+| Correlated padding | Extra factors added only to satisfy the platform's "≥ 5 valid factors" rule; here the four value factors are correlated with each other (two are B/M variants) and do not add independent alpha |
+| Winsorize → z-score | Pool composite preprocessing: clip factor values at the 1st/99th percentiles, then standardize to zero mean and unit variance before equal-weight averaging |
+| `p < 0.0019`, `p < 0.0016` | Significance thresholds printed on some reports; the repository does not record their derivation and they cannot be rebuilt from the published artefacts |
 
 ## FAQ
 
@@ -163,7 +175,7 @@ The platform rule freezes monthly points when fewer than five valid factors are 
 <details>
 <summary><b>What is p < 0.0033?</b></summary>
 
-The multiple-testing reference printed on the two 15-candidate reports (roughly 0.05/15). The other reports print p < 0.0019 or p < 0.0016; the repository does not document how those were derived.
+The multiple-testing reference printed on the two 15-candidate reports (roughly 0.05/15). The other reports print p < 0.0019 or p < 0.0016; the repository does not document how those were derived, and they cannot be rebuilt from the published artefacts (only aggregate report tables remain).
 </details>
 
 <details>
@@ -197,6 +209,8 @@ Machine-readable citation metadata is in `CITATION.cff`. No manuscript is attach
 
 Code is released under the MIT License; documentation is released under CC BY 4.0. See `LICENSE`.
 
+GitHub's sidebar shows **Other** for this repository because it is a dual license: MIT for code, CC BY 4.0 for documentation (single-license detectors cannot classify the combination).
+
 ## Related releases
 
 These four repositories are independent releases from one research programme. Counts are not pooled across them.
@@ -207,3 +221,5 @@ These four repositories are independent releases from one research programme. Co
 | [RAG Evaluation](https://github.com/ON9z/rag-evaluation-release) | Coverage is not answer correctness: a small RAG evaluation | LLM evaluation & measurement |
 | [Factor Falsification](https://github.com/ON9z/factor-falsification-release) | Ten-gate validation of 42 prespecified A-share factor cells: 0 survivors | Factor research |
 | **PandaAI Mining** (this repo) | PandaAI factor-mining exploration: five-factor pool, no alpha claim | Factor research |
+
+The `-release` suffix marks sanitized, versioned public releases of this research programme. An earlier 2026-09-05 snapshot of Factor Falsification is archived at [the legacy snapshot repository](https://github.com/ON9z/factor-falsification) and is superseded by the `-release` repository. Other work by the same author: [agent-lessons](https://github.com/ON9z/hoh-lun-ong-gow) — failure modes and engineering guidelines for long-horizon AI agent collaboration (active).

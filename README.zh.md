@@ -7,6 +7,8 @@
 ![Release](https://img.shields.io/badge/release-v0.2.0-blue)
 ![Status](https://img.shields.io/badge/status-exploratory-orange)
 
+**生命周期：** 研究发布 v0.2.0（2026-12-31）—— 已冻结；除勘误外不再计划更新。**作者：** Jiadong Lin（林嘉栋），独立研究者 —— 勘误请走 GitHub issues。
+
 > **一次因子挖掘竞赛的参赛记录，从内部看是什么样？** 这个仓库是 PandaAI 平台上一次探索的方法与聚合记录：六份平台回测报告（共 **56 行候选、31 个不同的因子名**），以及一份 **五因子“小市值价值”池** 的提交说明（提交日期 2026-08-31）。作者自己的结论是：在比赛“等权对市值加权”的基准下，这个池子主要是**小市值（size）β**，**不是新的 alpha**。
 
 平台原始结果、账户数据、平台因子 ID 和市场数据都没有发布；这里只有聚合报告和提交说明。
@@ -93,7 +95,7 @@ python -X utf8 verify.py
   "ok": true,
   "package": "pandaai-mining",
   "files": 21,
-  "bytes": 70103,
+  "bytes": 78164,
   "errors": [],
   "error_count": 0
 }
@@ -120,6 +122,10 @@ python -X utf8 verify.py
 - **原始结果已排除。** 没有原始载荷，报告里的数字就无法复算。基于模式的脱敏不保证匿名（`docs/PRIVACY.md`）。
 - **不是投资建议。**
 
+## 为什么值得关注
+
+公开的因子文章大多展示一个赚钱的回测。这个仓库发布的是相反方向的证据：六份平台报告里唯一稳健的信号是小市值 β，作者自己提交的五因子池也被他描述为 size 主导。它的价值有三点：记录了一份真实竞赛回测输出的样子；示范了如实读结果（是 β 不是 α）；以及提醒 `long_sharpe` 这类平台特有诊断指标不是官方评分。
+
 ## 术语表
 
 | 术语 | 含义 |
@@ -133,6 +139,12 @@ python -X utf8 verify.py
 | C 指标 | 平台对已提交因子池给出的官方 pool 级竞赛评分；这些报告没有印出它，单因子诊断指标不能替代（提交说明提到竞赛评分里的 A 分 20%、C 分 45%） |
 | `p < 0.0033` | 两份 15 候选报告印出的多重检验参考线（约 0.05/15）；其余报告印 0.0019 或 0.0016 |
 | 市值中性化 | 按市值拆分全集，看价值/成长因子在大盘股内部是否还成立 |
+| beta / alpha | β 是由共同暴露（这里是市值 / size 因子）解释的收益；α 是扣除该暴露后剩下的收益。提交说明写明该池是 size β 而不是 α |
+| RankIC | 因子值与未来收益之间的秩相关（Spearman），在调仓期上取平均；见 `candidates_b2.report.md` 各候选（如 `size` −0.0441） |
+| ICIR | 各期 IC 的均值除以标准差（IC 的信息比率）；衡量稳定性，不衡量收益 |
+| 相关填充（correlated padding） | 仅为满足平台「有效因子 ≥ 5」规则而加入的因子；这里的四个价值因子彼此相关（两个是 B/M 的不同版本），不提供独立 α |
+| Winsorize → z-score | 因子池等权合成前的预处理：把因子值在第 1/99 百分位截尾，再标准化为零均值、单位方差 |
+| `p < 0.0019`、`p < 0.0016` | 部分报告印出的显著性阈值；仓库未记录其推导过程，无法从发布物重建 |
 
 ## 常见问题
 
@@ -163,7 +175,7 @@ python -X utf8 verify.py
 <details>
 <summary><b>p < 0.0033 是什么？</b></summary>
 
-两份 15 候选报告印出的多重检验参考线（大致是 0.05/15）。其余报告印的是 p < 0.0019 或 p < 0.0016；仓库没有说明这两个值怎么来的。
+两份 15 候选报告印出的多重检验参考线（大致是 0.05/15）。其余报告印的是 p < 0.0019 或 p < 0.0016；仓库没有说明这两个值怎么来的，也无法从发布物重建（只剩汇总报告表）。
 </details>
 
 <details>
@@ -197,6 +209,8 @@ python -X utf8 verify.py
 
 代码采用 MIT License；文档采用 CC BY 4.0。详见 `LICENSE`。
 
+GitHub 侧栏把这个仓库的许可证显示为 **Other**，因为它是双许可：代码 MIT、文档 CC BY 4.0（单一许可证检测器无法归类这个组合）。
+
 ## 相关发布
 
 这四个仓库是同一个研究计划的独立发布；数字不能跨仓库合并。
@@ -207,3 +221,5 @@ python -X utf8 verify.py
 | [RAG 评测](https://github.com/ON9z/rag-evaluation-release) | 检索覆盖不等于答案正确：一次小型 RAG 评测 | LLM 评测与测量 |
 | [Factor Falsification](https://github.com/ON9z/factor-falsification-release) | 42 个预设 A 股因子单元的十道闸门验证：0 个存活 | 因子研究 |
 | **PandaAI Mining**（本仓库） | PandaAI 因子挖掘探索：五因子池，不声称 alpha | 因子研究 |
+
+`-release` 后缀表示本研究计划的脱敏、带版本的公开发布。Factor Falsification 的更早快照（2026-09-05）已归档于[遗留快照仓库](https://github.com/ON9z/factor-falsification)，已被 `-release` 仓库取代。同一作者的其他工作：[agent-lessons](https://github.com/ON9z/hoh-lun-ong-gow) —— 长程 AI Agent 协作的失效模式与工程准则（活跃维护）。
