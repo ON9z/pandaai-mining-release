@@ -4,10 +4,10 @@
 
 [![License: MIT + CC BY 4.0](https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-blue)](#许可)
 [![Verify](https://github.com/ON9z/pandaai-mining-release/actions/workflows/verify.yml/badge.svg)](https://github.com/ON9z/pandaai-mining-release/actions/workflows/verify.yml)
-![Release](https://img.shields.io/badge/release-v0.2.4-blue)
+![Release](https://img.shields.io/badge/release-v0.2.5-blue)
 ![Status](https://img.shields.io/badge/status-exploratory-orange)
 
-生命周期： 研究发布 v0.2.4（2027-01-01；日期口径 UTC+8）。已冻结，仅接受勘误。作者： Jiadong Lin（林嘉栋），独立研究者；勘误请走 GitHub issues。
+生命周期： 研究发布 v0.2.5（2027-01-01；日期口径 UTC+8）。已冻结，仅接受勘误。作者： Jiadong Lin（林嘉栋），独立研究者；勘误请走 GitHub issues。
 
 > 一次因子挖掘竞赛的参赛记录，从内部看是什么样？ 这个仓库是 PandaAI 平台上一次探索的方法与聚合记录：六份平台回测报告（共 56 行候选、31 个不同的因子名），以及一份 五因子“小市值价值”池 的提交说明（提交日期 2026-08-31）。作者自己的结论是：在比赛“等权对市值加权”的基准下，这个池子主要是小市值（size）β，不是新的 alpha。
 
@@ -98,8 +98,8 @@ python -X utf8 verify.py
 {
   "ok": true,
   "package": "pandaai-mining",
-  "files": 24,
-  "bytes": 100235,
+  "files": 25,
+  "bytes": 101794,
   "errors": [],
   "error_count": 0
 }
@@ -201,7 +201,7 @@ python -X utf8 verify.py
   author  = {Lin, Jiadong},
   title   = {PandaAI Factor Exploration: Six Candidate Reports, One Five-Factor Pool, No Alpha Claim},
   year    = {2026},
-  version = {0.2.4},
+  version = {0.2.5},
   url     = {https://github.com/ON9z/pandaai-mining-release},
   note    = {Exploratory platform-specific record; raw results excluded}
 }
