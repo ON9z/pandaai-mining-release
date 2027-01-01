@@ -4,10 +4,10 @@
 
 [![License: MIT + CC BY 4.0](https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-blue)](#ライセンス)
 [![Verify](https://github.com/ON9z/pandaai-mining-release/actions/workflows/verify.yml/badge.svg)](https://github.com/ON9z/pandaai-mining-release/actions/workflows/verify.yml)
-![Release](https://img.shields.io/badge/release-v0.2.0-blue)
+![Release](https://img.shields.io/badge/release-v0.2.1-blue)
 ![Status](https://img.shields.io/badge/status-exploratory-orange)
 
-**ライフサイクル：** 研究リリース v0.2.0（2026-12-31）—— 凍結済み。正誤表（errata）以外の更新は予定していません。**著者：** Jiadong Lin（林嘉栋）、独立研究者 —— ご指摘は GitHub issues へ。
+**ライフサイクル：** 研究リリース v0.2.1（2027-01-01、日付は UTC+8）—— 凍結済み。正誤表（errata）以外の更新は予定していません。**著者：** Jiadong Lin（林嘉栋）、独立研究者 —— ご指摘は GitHub issues へ。
 
 > **ファクター探索コンペの応募記録を内側から見るとどうなるか。** このリポジトリは PandaAI プラットフォーム上での探索の手法と集計の記録です。プラットフォームのバックテストレポート 6 本（合計 **56 行の候補、31 個の異なるファクター名**）と、**5 ファクターの「小型バリュー」プール**の提出メモ（提出日 2026-08-31）を収録しています。著者自身の結論は、コンペの「均等加重対時価総額加重」ベンチマークの下では、このプールは主に**小型株（size）ベータ**であり、**新しい alpha ではない**というものです。
 
@@ -95,7 +95,7 @@ python -X utf8 verify.py
   "ok": true,
   "package": "pandaai-mining",
   "files": 21,
-  "bytes": 78164,
+  "bytes": 78251,
   "errors": [],
   "error_count": 0
 }
@@ -197,7 +197,7 @@ python -X utf8 verify.py
   author  = {Lin, Jiadong},
   title   = {PandaAI Factor Exploration: Six Candidate Reports, One Five-Factor Pool, No Alpha Claim},
   year    = {2026},
-  version = {0.2.0},
+  version = {0.2.1},
   url     = {https://github.com/ON9z/pandaai-mining-release},
   note    = {Exploratory platform-specific record; raw results excluded}
 }
