@@ -4,16 +4,18 @@
 
 [![License: MIT + CC BY 4.0](https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-blue)](#ライセンス)
 [![Verify](https://github.com/ON9z/pandaai-mining-release/actions/workflows/verify.yml/badge.svg)](https://github.com/ON9z/pandaai-mining-release/actions/workflows/verify.yml)
-![Release](https://img.shields.io/badge/release-v0.2.3-blue)
+![Release](https://img.shields.io/badge/release-v0.2.4-blue)
 ![Status](https://img.shields.io/badge/status-exploratory-orange)
 
-ライフサイクル： 研究リリース v0.2.3（2027-01-01、日付は UTC+8）。状態：凍結済み（正誤表のみ）。著者： Jiadong Lin（林嘉栋）、独立研究者。ご指摘は GitHub issues へ。
+ライフサイクル： 研究リリース v0.2.4（2027-01-01、日付は UTC+8）。状態：凍結済み（正誤表のみ）。著者： Jiadong Lin（林嘉栋）、独立研究者。ご指摘は GitHub issues へ。
 
 > ファクター探索コンペの応募記録を内側から見るとどうなるか。 このリポジトリは PandaAI プラットフォーム上での探索の手法と集計の記録です。プラットフォームのバックテストレポート 6 本（合計 56 行の候補、31 個の異なるファクター名）と、5 ファクターの「小型バリュー」プールの提出メモ（提出日 2026-08-31）を収録しています。著者自身の結論は、コンペの「均等加重対時価総額加重」ベンチマークの下では、このプールは主に小型株（size）ベータであり、新しい alpha ではないというものです。
 
 プラットフォームの生の結果、口座データ、プラットフォームのファクター ID、市場データは含めていません。公開しているのは集計レポートと提出メモだけです。
 
 対象読者：ファクター探索の手法を比較したい人、プラットフォームの負の結果を記録として残したい人。売買シグナルを探す用途には使えません。生のペイロードと各バッチのサンプル期間は非公開で、同じファクターでもバッチ間で数値が大きく異なります（例：`v_div_yield` +16.44% と +0.04%）。
+
+![PandaAI マイニングの概要](assets/overview.svg)
 
 ## 要点
 
@@ -96,8 +98,8 @@ python -X utf8 verify.py
 {
   "ok": true,
   "package": "pandaai-mining",
-  "files": 23,
-  "bytes": 97531,
+  "files": 24,
+  "bytes": 100235,
   "errors": [],
   "error_count": 0
 }
@@ -199,7 +201,7 @@ python -X utf8 verify.py
   author  = {Lin, Jiadong},
   title   = {PandaAI Factor Exploration: Six Candidate Reports, One Five-Factor Pool, No Alpha Claim},
   year    = {2026},
-  version = {0.2.3},
+  version = {0.2.4},
   url     = {https://github.com/ON9z/pandaai-mining-release},
   note    = {Exploratory platform-specific record; raw results excluded}
 }
@@ -222,4 +224,4 @@ python -X utf8 verify.py
 | [Factor Falsification](https://github.com/ON9z/factor-falsification-release) | A 株ファクター 42 事前指定セルの 10 ゲート検証：生存 0 | ファクター研究 |
 | PandaAI Mining（本リポジトリ） | PandaAI ファクター探索：5 ファクターのプール、alpha は主張しない | ファクター研究 |
 
-`-release` はこの研究プログラムの除染済み・バージョン付き公開リリースを表します。Factor Falsification の 2026-09-05 の旧スナップショットは[旧スナップショットリポジトリ](https://github.com/ON9z/factor-falsification)にアーカイブ済みで、`-release` リポジトリに置き換えられています。同著者の別プロジェクト：[agent-lessons](https://github.com/ON9z/hoh-lun-ong-gow) —— 長期的な AI エージェント協働の失敗モードとエンジニアリングガイドライン（アクティブ）。
+`-release` はこの研究プログラムの除染済み・バージョン付き公開リリースを表します。Factor Falsification の 2026-09-05 の旧スナップショットは[旧スナップショットリポジトリ](https://github.com/ON9z/factor-falsification-legacy)にアーカイブ済みで、`-release` リポジトリに置き換えられています。同著者の別プロジェクト：[agent-lessons](https://github.com/ON9z/hoh-lun-ong-gow) —— 長期的な AI エージェント協働の失敗モードとエンジニアリングガイドライン（アクティブ）。
