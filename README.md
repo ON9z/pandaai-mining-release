@@ -4,14 +4,16 @@ English | [中文](README.zh.md) | [日本語](README.ja.md)
 
 [![License: MIT + CC BY 4.0](https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-blue)](#license)
 [![Verify](https://github.com/ON9z/pandaai-mining-release/actions/workflows/verify.yml/badge.svg)](https://github.com/ON9z/pandaai-mining-release/actions/workflows/verify.yml)
-![Release](https://img.shields.io/badge/release-v0.2.2-blue)
+![Release](https://img.shields.io/badge/release-v0.2.3-blue)
 ![Status](https://img.shields.io/badge/status-exploratory-orange)
 
-Lifecycle: research release v0.2.2 (2027-01-01; dates in UTC+8). Frozen, errata only. Author: Jiadong Lin (林嘉栋), independent researcher; please use GitHub issues for corrections.
+Lifecycle: research release v0.2.3 (2027-01-01; dates in UTC+8). Frozen, errata only. Author: Jiadong Lin (林嘉栋), independent researcher; please use GitHub issues for corrections.
 
 > What does a factor-mining competition entry look like from the inside? This repository is the method-and-aggregate record of an exploration on the PandaAI platform. It ships six platform backtest reports covering 56 candidate rows and 31 distinct factor names, plus the submission note for a five-factor "small-cap value" pool (submitted 2026-08-31). The author's own conclusion: the pool is mainly a small-cap (size) beta under the competition's equal-weight-vs-cap-weight benchmark, not a new alpha.
 
 Raw platform results, account data, platform factor IDs, and market data are excluded. Only the aggregate reports and the submission note are published.
+
+Who this is for: readers comparing factor-mining methodology or archiving negative platform results. Do not use it to look for tradable signals: raw payloads and per-batch sample windows are not published, and the same factor can show very different numbers across batches (for example `v_div_yield` +16.44% vs +0.04%).
 
 ## TL;DR
 
@@ -94,8 +96,8 @@ Expected output:
 {
   "ok": true,
   "package": "pandaai-mining",
-  "files": 21,
-  "bytes": 77946,
+  "files": 23,
+  "bytes": 97531,
   "errors": [],
   "error_count": 0
 }
@@ -197,7 +199,7 @@ No. Every report states they are direction-selected single-factor diagnostics, n
   author  = {Lin, Jiadong},
   title   = {PandaAI Factor Exploration: Six Candidate Reports, One Five-Factor Pool, No Alpha Claim},
   year    = {2026},
-  version = {0.2.2},
+  version = {0.2.3},
   url     = {https://github.com/ON9z/pandaai-mining-release},
   note    = {Exploratory platform-specific record; raw results excluded}
 }
@@ -207,9 +209,7 @@ Machine-readable citation metadata is in `CITATION.cff`. No manuscript is attach
 
 ## License
 
-Code is released under the MIT License; documentation is released under CC BY 4.0. See `LICENSE`.
-
-GitHub's sidebar shows Other for this repository because it is a dual license: MIT for code, CC BY 4.0 for documentation (single-license detectors cannot classify the combination).
+Code is released under the MIT License (`LICENSE`); documentation is released under CC BY 4.0 (`LICENSE-CC-BY-4.0`). Scope, exclusions and disclaimers are in `LICENSING.md`. GitHub detects the root `LICENSE` as MIT.
 
 ## Related releases
 

@@ -11,32 +11,42 @@
     {
       "path": "CITATION.cff",
       "bytes": 380,
-      "sha256": "291d5a081f12189b58b970fd5f58d1f10c3fd6802db112620c2003f5c3165cb2"
+      "sha256": "dbaa8aabd18a188c262980bdc2b2d0712d0840493ff98a48e39f2d59b1bbb96f"
     },
     {
       "path": "LICENSE",
-      "bytes": 1886,
-      "sha256": "dd4d999d38937287646dfadeb32015726616589df7b194051e399d6507183e7e"
+      "bytes": 1080,
+      "sha256": "389416152057074ae05692ba67b8b3004d26a7dee77f4d94fbb2a321bb6db90d"
+    },
+    {
+      "path": "LICENSE-CC-BY-4.0",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "LICENSING.md",
+      "bytes": 936,
+      "sha256": "fc3d6196fa0d27c58d0054058c6c74f9863e3e997467b1ac7406d2ab94c54d62"
     },
     {
       "path": "README.ja.md",
-      "bytes": 21150,
-      "sha256": "dd243dae8123570bdcd6bdc5e4e04c56b3f81990dcf532bcfd7dc24f3b99ce56"
+      "bytes": 21442,
+      "sha256": "9bfa539b5440a9b9bb292de07dd0ca1fe4de84295aa70b9d0c4baedabeb471b4"
     },
     {
       "path": "README.md",
-      "bytes": 17370,
-      "sha256": "a17aa486664f07c105eac074e2e580bafa756d93b2137f2c09977f852fa1e077"
+      "bytes": 17627,
+      "sha256": "af9a869b6a63f5d0196ae7f2062cf97ff8b8ea726aa3a0e786b9580d71150f5d"
     },
     {
       "path": "README.zh.md",
-      "bytes": 16113,
-      "sha256": "64c8a3cbdaf23a0a1663c32c2d1298f3f941c9df8ddcd08c4dd2684965b4440d"
+      "bytes": 16342,
+      "sha256": "21cabf6db9c5a0618045c10c2b84674837cd2bd4ee005396fd0b0d303423b976"
     },
     {
       "path": "verify.py",
-      "bytes": 4229,
-      "sha256": "2d92fb860c5fc3cc67248dfeb425b89d7bbdb7402bd86dc431735dcb800bdb64"
+      "bytes": 4249,
+      "sha256": "459b40bf74fce65bad3dd9276901ec0017563a7f47ff734ca4c3ba4663cd5656"
     },
     {
       "path": ".github/workflows/verify.yml",
@@ -109,6 +119,6 @@
       "sha256": "a17b2310f4677be29c2cc75fbede7d2bbc0cc408279b8cba000c5d3cd32181b9"
     }
   ],
-  "total_files": 21,
-  "total_bytes": 77946
+  "total_files": 23,
+  "total_bytes": 97531
 }

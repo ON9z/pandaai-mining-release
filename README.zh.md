@@ -4,14 +4,16 @@
 
 [![License: MIT + CC BY 4.0](https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-blue)](#许可)
 [![Verify](https://github.com/ON9z/pandaai-mining-release/actions/workflows/verify.yml/badge.svg)](https://github.com/ON9z/pandaai-mining-release/actions/workflows/verify.yml)
-![Release](https://img.shields.io/badge/release-v0.2.2-blue)
+![Release](https://img.shields.io/badge/release-v0.2.3-blue)
 ![Status](https://img.shields.io/badge/status-exploratory-orange)
 
-生命周期： 研究发布 v0.2.2（2027-01-01；日期口径 UTC+8）。已冻结，仅接受勘误。作者： Jiadong Lin（林嘉栋），独立研究者；勘误请走 GitHub issues。
+生命周期： 研究发布 v0.2.3（2027-01-01；日期口径 UTC+8）。已冻结，仅接受勘误。作者： Jiadong Lin（林嘉栋），独立研究者；勘误请走 GitHub issues。
 
 > 一次因子挖掘竞赛的参赛记录，从内部看是什么样？ 这个仓库是 PandaAI 平台上一次探索的方法与聚合记录：六份平台回测报告（共 56 行候选、31 个不同的因子名），以及一份 五因子“小市值价值”池 的提交说明（提交日期 2026-08-31）。作者自己的结论是：在比赛“等权对市值加权”的基准下，这个池子主要是小市值（size）β，不是新的 alpha。
 
 平台原始结果、账户数据、平台因子 ID 和市场数据都没有发布；这里只有聚合报告和提交说明。
+
+适合谁：比较因子挖掘方法、或归档平台负结果的读者。不要用它寻找可交易信号：平台原始结果与各批次样本区间未发布，同一因子在不同报告里数值可能相差很大（例如 `v_div_yield` +16.44% 与 +0.04%）。
 
 ## 先看结论
 
@@ -94,8 +96,8 @@ python -X utf8 verify.py
 {
   "ok": true,
   "package": "pandaai-mining",
-  "files": 21,
-  "bytes": 77946,
+  "files": 23,
+  "bytes": 97531,
   "errors": [],
   "error_count": 0
 }
@@ -197,7 +199,7 @@ python -X utf8 verify.py
   author  = {Lin, Jiadong},
   title   = {PandaAI Factor Exploration: Six Candidate Reports, One Five-Factor Pool, No Alpha Claim},
   year    = {2026},
-  version = {0.2.2},
+  version = {0.2.3},
   url     = {https://github.com/ON9z/pandaai-mining-release},
   note    = {Exploratory platform-specific record; raw results excluded}
 }
@@ -207,9 +209,7 @@ python -X utf8 verify.py
 
 ## 许可
 
-代码采用 MIT License；文档采用 CC BY 4.0。详见 `LICENSE`。
-
-GitHub 侧栏把这个仓库的许可证显示为 Other，因为它是双许可：代码 MIT、文档 CC BY 4.0（单一许可证检测器无法归类这个组合）。
+代码采用 MIT License（`LICENSE`）；文档采用 CC BY 4.0（`LICENSE-CC-BY-4.0`）。适用范围、排除项与免责声明见 `LICENSING.md`。GitHub 会把根目录 `LICENSE` 识别为 MIT。
 
 ## 相关发布
 
