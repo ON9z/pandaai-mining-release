@@ -11,7 +11,7 @@
     {
       "path": "CITATION.cff",
       "bytes": 380,
-      "sha256": "abcf39120d8728de42e80189c20379ac9fd06f7ad79b898fdda9ecf9060fd448"
+      "sha256": "291d5a081f12189b58b970fd5f58d1f10c3fd6802db112620c2003f5c3165cb2"
     },
     {
       "path": "LICENSE",
@@ -20,18 +20,18 @@
     },
     {
       "path": "README.ja.md",
-      "bytes": 21262,
-      "sha256": "da1dfcf54f2489d5eb477e036f9833bf7b8f5e0ea21b1821a2d61e538a7e8833"
+      "bytes": 21150,
+      "sha256": "dd243dae8123570bdcd6bdc5e4e04c56b3f81990dcf532bcfd7dc24f3b99ce56"
     },
     {
       "path": "README.md",
-      "bytes": 17472,
-      "sha256": "07c95a4ce1a1e4901285eeafdc1a08b4c9a51901dbccddfb40354adaee76ddf2"
+      "bytes": 17370,
+      "sha256": "a17aa486664f07c105eac074e2e580bafa756d93b2137f2c09977f852fa1e077"
     },
     {
       "path": "README.zh.md",
-      "bytes": 16204,
-      "sha256": "828717182e83014050ccc6700f182f71e834050b0ae03c3a5ea1192dd6b51577"
+      "bytes": 16113,
+      "sha256": "64c8a3cbdaf23a0a1663c32c2d1298f3f941c9df8ddcd08c4dd2684965b4440d"
     },
     {
       "path": "verify.py",
@@ -110,5 +110,5 @@
     }
   ],
   "total_files": 21,
-  "total_bytes": 78251
+  "total_bytes": 77946
 }

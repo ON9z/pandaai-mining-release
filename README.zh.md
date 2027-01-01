@@ -1,15 +1,15 @@
 # PandaAI 因子探索：六份候选报告、一个五因子池、不声称 alpha
 
-[English](README.md) | **中文** | [日本語](README.ja.md)
+[English](README.md) | 中文 | [日本語](README.ja.md)
 
 [![License: MIT + CC BY 4.0](https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-blue)](#许可)
 [![Verify](https://github.com/ON9z/pandaai-mining-release/actions/workflows/verify.yml/badge.svg)](https://github.com/ON9z/pandaai-mining-release/actions/workflows/verify.yml)
-![Release](https://img.shields.io/badge/release-v0.2.1-blue)
+![Release](https://img.shields.io/badge/release-v0.2.2-blue)
 ![Status](https://img.shields.io/badge/status-exploratory-orange)
 
-**生命周期：** 研究发布 v0.2.1（2027-01-01；日期口径 UTC+8）—— 已冻结；除勘误外不再计划更新。**作者：** Jiadong Lin（林嘉栋），独立研究者 —— 勘误请走 GitHub issues。
+生命周期： 研究发布 v0.2.2（2027-01-01；日期口径 UTC+8）。已冻结，仅接受勘误。作者： Jiadong Lin（林嘉栋），独立研究者；勘误请走 GitHub issues。
 
-> **一次因子挖掘竞赛的参赛记录，从内部看是什么样？** 这个仓库是 PandaAI 平台上一次探索的方法与聚合记录：六份平台回测报告（共 **56 行候选、31 个不同的因子名**），以及一份 **五因子“小市值价值”池** 的提交说明（提交日期 2026-08-31）。作者自己的结论是：在比赛“等权对市值加权”的基准下，这个池子主要是**小市值（size）β**，**不是新的 alpha**。
+> 一次因子挖掘竞赛的参赛记录，从内部看是什么样？ 这个仓库是 PandaAI 平台上一次探索的方法与聚合记录：六份平台回测报告（共 56 行候选、31 个不同的因子名），以及一份 五因子“小市值价值”池 的提交说明（提交日期 2026-08-31）。作者自己的结论是：在比赛“等权对市值加权”的基准下，这个池子主要是小市值（size）β，不是新的 alpha。
 
 平台原始结果、账户数据、平台因子 ID 和市场数据都没有发布；这里只有聚合报告和提交说明。
 
@@ -17,12 +17,12 @@
 
 - **测了什么。** 六份平台回测报告，口径是 5 日调仓、10 组、单边 0.30% 成本，共 56 行候选（31 个不同因子名）。头两批 15 候选的报告印着多重检验参考线 `p < 0.0033`（约 0.05/15）；另外四份报告印的是 `p < 0.0019` 或 `p < 0.0016`。提交的是一个五因子池（`size` + 四个价值因子）。
 - **报告说了什么。**
-  - `size` 是各批里唯一稳健的信号：`candidates_b2` 净超额 +23.52%（RankIC −0.044、换手 6.06%、long Sharpe 0.963、**最大回撤 53.88%**、月胜率 73.33%）；`candidates_p1` +28.81%；`candidates_p2` +18.32%。
+  - `size` 是各批里唯一稳健的信号：`candidates_b2` 净超额 +23.52%（RankIC −0.044、换手 6.06%、long Sharpe 0.963、最大回撤 53.88%、月胜率 73.33%）；`candidates_p1` +28.81%；`candidates_p2` +18.32%。
   - 池里四个价值因子是为了满足平台“有效因子 ≥ 5 个”规则而加进来的高相关 padding；等权合成后仍由 size 主导。
   - 市值中性化检验（`candidates_neutral.report.md`）：大盘价值 −5.38%、大盘高毛利 −11.96%——价值/毛利的效应在大盘股里站不住。
   - 提交说明自己的结论：“这是 β 不是 α”；348 个公开字段里只有 size β 稳健。
   - 2026-09-07 的补测：两个资金流因子（2 因子 × 2 方向 × 3 持有期 = 12 格）全部 FAIL；五因子池维持不变。
-- **它不能说明什么。** 不能说明找到了新 alpha，也不能代表官方 pool 级分数。每份报告都写明：`long_sharpe`、回撤、月胜率是方向选定的单因子诊断指标，**不是官方 pool 级 C 指标**。原始结果文件没有发布，所以报告里的候选级数字无法只靠这个仓库复算。
+- **它不能说明什么。** 不能说明找到了新 alpha，也不能代表官方 pool 级分数。每份报告都写明：`long_sharpe`、回撤、月胜率是方向选定的单因子诊断指标，不是官方 pool 级 C 指标。原始结果文件没有发布，所以报告里的候选级数字无法只靠这个仓库复算。
 
 ## 六份报告
 
@@ -37,7 +37,7 @@
 | `reports/candidates_p1.report.md` | 5 | p < 0.0019 | `size` +28.81%（Sharpe 1.2488、最大回撤 22.59%、月胜率 71.43%）；`vq_bm_gross` +10.75%；`v_comp` +7.27% |
 | `reports/candidates_p2.report.md` | 5 | p < 0.0019 | `size` +18.32%（Sharpe 0.8401、最大回撤 51.28%）；`v_ev_ebit_lyr` +2.62%；`v_bm_ttm` −0.05%；`v_comp` −1.13% |
 
-合计：**56 行、31 个不同因子名**。“15 个候选”只适用于那两份 15 行的报告。两份 15 行报告在相同因子名上的数字差别很大（例如 `v_div_yield` +16.44% 对 +0.04%）；报告本身没有写样本区间，所以引用时务必带上报告名，不要把某一批的数字说成“那个”结果。
+合计：56 行、31 个不同因子名。“15 个候选”只适用于那两份 15 行的报告。两份 15 行报告在相同因子名上的数字差别很大（例如 `v_div_yield` +16.44% 对 +0.04%）；报告本身没有写样本区间，所以引用时务必带上报告名，不要把某一批的数字说成“那个”结果。
 
 ## 提交的五因子池
 
@@ -53,7 +53,7 @@
 
 - **为什么是 5 个因子？** 平台规则规定有效因子少于 5 个时当月积分冻结；四个价值因子是相关 padding（`v_bm_ttm` 与 `v_bm_lf` 是 B/M 的两个口径）。提交说明自己说这是 β 不是 α。
 - **提交池的设置**（来自 `SUBMISSION.md`）：风格标签“小市值价值”；池内等权合成（1–99% Winsorize → Z-score）；单边成本 0.3%；基准中证全指；剔除 ST/停牌/一字板；池因子数 ≤ 50；每日 19:00 前提交计入当天，提交后仅每月 1–3 日可改。
-- **调仓周期：** 提交的池子用 **10 日** 调仓（提交后锁定不可改）。上面所有候选回测都是 **5 日** 口径；提交说明写了本地 5 年回测全是 5 日口径，10 日是推理推荐、未实测。
+- **调仓周期：** 提交的池子用 10 日 调仓（提交后锁定不可改）。上面所有候选回测都是 5 日 口径；提交说明写了本地 5 年回测全是 5 日口径，10 日是推理推荐、未实测。
 - **提交说明里的作者自述检验**（仓库内没有对应的 JSON）：348 个公开字段里没有真 alpha，只有 size β 稳健；剔除最小 30% 市值后，size 超额从 +0.765%（t 8.93）掉到 +0.042%（t 1.42），|ICIR| 0.267 → 0.087。
 
 ### 资金流补测（2026-09-07）：12 格全部 FAIL
@@ -95,13 +95,13 @@ python -X utf8 verify.py
   "ok": true,
   "package": "pandaai-mining",
   "files": 21,
-  "bytes": 78251,
+  "bytes": 77946,
   "errors": [],
   "error_count": 0
 }
 ```
 
-它检查什么：逐文件对照 `MANIFEST.json`（SHA-256）、禁止的路径片段与文件类型、凭据与 PII 文本模式。它**不**做什么：不重算任何候选统计。检查通过只表示包完整，不代表这些数字被独立复现过。
+它检查什么：逐文件对照 `MANIFEST.json`（SHA-256）、禁止的路径片段与文件类型、凭据与 PII 文本模式。它不做什么：不重算任何候选统计。检查通过只表示包完整，不代表这些数字被独立复现过。
 
 仓库里没有别的可执行代码。
 
@@ -114,7 +114,7 @@ python -X utf8 verify.py
 | 阅读提交说明里的规则与结论 | 把报告里的诊断指标当作官方 pool 级 C 指标 |
 | 运行 `verify.py` 确认包完整性 | 把 `verify.py` 通过当作复现 |
 
-## 范围与非主张
+## 范围与局限
 
 - **探索性、平台特定。** 它不是 Factor Falsification 42 单元矩阵或 MC4 61 因子普查的复现，计数也不能和它们合并。
 - **不声称 alpha。** 作者自己的结论是：在比赛特定的基准（等权多头对市值加权基准）下，这个池子主要是 size β。
@@ -197,7 +197,7 @@ python -X utf8 verify.py
   author  = {Lin, Jiadong},
   title   = {PandaAI Factor Exploration: Six Candidate Reports, One Five-Factor Pool, No Alpha Claim},
   year    = {2026},
-  version = {0.2.1},
+  version = {0.2.2},
   url     = {https://github.com/ON9z/pandaai-mining-release},
   note    = {Exploratory platform-specific record; raw results excluded}
 }
@@ -209,7 +209,7 @@ python -X utf8 verify.py
 
 代码采用 MIT License；文档采用 CC BY 4.0。详见 `LICENSE`。
 
-GitHub 侧栏把这个仓库的许可证显示为 **Other**，因为它是双许可：代码 MIT、文档 CC BY 4.0（单一许可证检测器无法归类这个组合）。
+GitHub 侧栏把这个仓库的许可证显示为 Other，因为它是双许可：代码 MIT、文档 CC BY 4.0（单一许可证检测器无法归类这个组合）。
 
 ## 相关发布
 
@@ -220,6 +220,6 @@ GitHub 侧栏把这个仓库的许可证显示为 **Other**，因为它是双许
 | [FinAgent](https://github.com/ON9z/finagent-paper-release) | 中国金融市场的纸面交易研究原型 + 28 条主张台账 | LLM 智能体与评测治理 |
 | [RAG 评测](https://github.com/ON9z/rag-evaluation-release) | 检索覆盖不等于答案正确：一次小型 RAG 评测 | LLM 评测与测量 |
 | [Factor Falsification](https://github.com/ON9z/factor-falsification-release) | 42 个预设 A 股因子单元的十道闸门验证：0 个存活 | 因子研究 |
-| **PandaAI Mining**（本仓库） | PandaAI 因子挖掘探索：五因子池，不声称 alpha | 因子研究 |
+| PandaAI Mining（本仓库） | PandaAI 因子挖掘探索：五因子池，不声称 alpha | 因子研究 |
 
 `-release` 后缀表示本研究计划的脱敏、带版本的公开发布。Factor Falsification 的更早快照（2026-09-05）已归档于[遗留快照仓库](https://github.com/ON9z/factor-falsification)，已被 `-release` 仓库取代。同一作者的其他工作：[agent-lessons](https://github.com/ON9z/hoh-lun-ong-gow) —— 长程 AI Agent 协作的失效模式与工程准则（活跃维护）。
